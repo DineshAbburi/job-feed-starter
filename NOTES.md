@@ -1,0 +1,9 @@
+- Fixed city aliases to ignore case and whitespace (for example, Bangalore -> Bengaluru).
+- Fixed experience parsing to use the lowest number in a range; fresher/internship remains 0.
+- Fixed duplicate detection to compare company, title and normalized city case-insensitively.
+- Canonicalized URLs for fallback duplicate identities, ignoring common tracking parameters.
+- Added search() with optional city, role substring and fresher-only filters; results sort newest first.
+- Added a FastAPI GET /jobs endpoint (city and q query parameters) plus /health.
+- Added requirements.txt; run locally with `uvicorn app:app --reload`.
+- Kept the supplied tests and original package/function names unchanged.
+- Threw away no supplied data or tests; no frontend was built because the Backend track was selected.
